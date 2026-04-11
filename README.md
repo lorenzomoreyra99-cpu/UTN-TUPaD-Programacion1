@@ -2,5 +2,13 @@
 
 
 
-Este es un cambio que realizo en el README
+Nombre: Lorenzo Moreyra
+
+Comision: 14 
+
+Regional: Reconquista
+
+
+
+Repositorio de todos los Tabajos Practicos del Primer cuatrimestre de ProgramacionI
 
